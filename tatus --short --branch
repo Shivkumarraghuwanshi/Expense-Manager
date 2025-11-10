@@ -1,0 +1,16 @@
+[33mcommit 8ce2b1e7e95db148e06f05bc432087fb806d1005[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Shivkumarraghuwanshi <shivkumarraghuwanshi119@gmail.com>
+Date:   Mon Nov 10 14:41:02 2025 +0530
+
+    Initial commit
+
+ .idea/.gitignore                              |  3 [32m+++[m
+ .idea/compiler.xml                            | 18 [32m++++++++++++++++++[m
+ .idea/encodings.xml                           |  6 [32m++++++[m
+ .idea/jarRepositories.xml                     | 20 [32m++++++++++++++++++++[m
+ .idea/misc.xml                                | 14 [32m++++++++++++++[m
+ .idea/modules.xml                             |  8 [32m++++++++[m
+ .idea/smartexpense-20251110T060852Z-1-001.iml |  9 [32m+++++++++[m
+ .idea/vcs.xml                                 |  6 [32m++++++[m
+ smartexpense                                  |  1 [32m+[m
+ 9 files changed, 85 insertions(+)
